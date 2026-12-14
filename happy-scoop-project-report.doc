@@ -1,0 +1,99 @@
+﻿<!doctype html>
+<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word" lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <title>เอกสารสรุปโครงการธุรกิจ Happy Scoop Ice Cream</title>
+  <style>
+    body { font-family: 'TH Sarabun New', 'Noto Sans Thai', Tahoma, sans-serif; color: #2B1B17; line-height: 1.55; margin: 28px; }
+    h1 { color: #BE1250; font-size: 26pt; margin-bottom: 4px; }
+    h2 { color: #2B1B17; font-size: 17pt; border-bottom: 1px solid #EAE2E6; padding-bottom: 4px; margin-top: 22px; }
+    p, li { font-size: 14pt; }
+    table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 13pt; }
+    th, td { border: 1px solid #D8CDD1; padding: 6px 8px; text-align: left; vertical-align: top; }
+    th { background: #FAF8F6; font-weight: bold; }
+    .cover-box { border: 1px solid #EAE2E6; background: #FAF8F6; padding: 16px; margin-bottom: 20px; }
+  </style>
+</head>
+<body>
+  <div class="cover-box">
+    <h1>Happy Scoop Ice Cream</h1>
+    <p><strong>สโลแกน:</strong> ความสุข...ที่ละลายในทุกคำ · เติมความสุขให้ทุกวันของคุณ</p>
+    <p><strong>ผู้จัดทำ:</strong> นายนัธวัฒน์ เพ็งแจ่ม · เลขที่ 2 · ชั้น ม.5/12</p>
+    <p><strong>วันที่จัดทำเอกสาร:</strong> 14 ธันวาคม 2569 เวลา 09:28</p>
+  </div>
+
+  <h2>1. แนวคิดและจุดเด่นของธุรกิจ</h2>
+  <ul>
+    <li><strong>วัตถุดิบคุณภาพ:</strong> คัดสรรนมสดแท้ โกโก้พรีเมียม และผลไม้สดใหม่ทุกวัน เพื่อรสชาติที่เข้มข้นและปลอดภัยในทุกคำ</li><li><strong>รสชาติหลากหลาย:</strong> ครบทั้งซิกเนเจอร์ช็อกโกแลต สตรอว์เบอร์รี่ คุกกี้แอนด์ครีม และรสพิเศษให้เลือกจับคู่ได้ไม่ซ้ำวัน</li><li><strong>ราคาสบายกระเป๋า:</strong> เริ่มต้นเพียง 39 บาทต่อถ้วย อิ่มอร่อย สดชื่น คุณภาพเกินราคา เข้าถึงได้ง่ายสำหรับทุกคน</li>
+  </ul>
+
+  <h2>2. เวลาให้บริการและเงื่อนไขการจัดส่ง</h2>
+  <p>เวลาเปิดให้บริการ: 10:00 – 19:00 น. | ค่าจัดส่ง: ฿15 (ส่งฟรีเมื่อสั่งครบ ฿150)</p>
+  <p>ประกาศประจำร้าน: ส่งฟรีเมื่อสั่งครบ 150 บาทในพื้นที่ใกล้เคียง</p>
+
+  <h2>3. รายการเมนูไอศกรีมและราคา</h2>
+  <table>
+    <thead>
+      <tr>
+        <th style="width:40px;text-align:center;">ที่</th>
+        <th>ชื่อเมนู</th>
+        <th>หมวดหมู่</th>
+        <th>รายละเอียด</th>
+        <th style="text-align:right;">ปกติ</th>
+        <th style="text-align:right;">จัมโบ้</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td style="text-align:center;">1</td>
+        <td><strong>ช็อกโกแลตเข้มข้น</strong><br/><span style="color:#666;font-size:12px;">Rich Chocolate Fudge</span></td>
+        <td>ซิกเนเจอร์ · พร้อมเสิร์ฟ</td>
+        <td>ไอศกรีมดาร์กช็อกโกแลตเนื้อเนียน ท็อปบราวนี่หนึบ ซอสช็อกโกแลต และเวเฟอร์โรล</td>
+        <td style="text-align:right;">฿49</td>
+        <td style="text-align:right;">฿69</td>
+      </tr>
+      <tr>
+        <td style="text-align:center;">2</td>
+        <td><strong>สตรอว์เบอร์รี่หอมหวาน</strong><br/><span style="color:#666;font-size:12px;">Sweet Strawberry Bliss</span></td>
+        <td>ผลไม้สด · พร้อมเสิร์ฟ</td>
+        <td>ไอศกรีมสตรอว์เบอร์รี่นมสด ราดแยมสตรอว์เบอร์รี่ฉ่ำ พร้อมสตรอว์เบอร์รี่สดเต็มลูก</td>
+        <td style="text-align:right;">฿49</td>
+        <td style="text-align:right;">฿69</td>
+      </tr>
+      <tr>
+        <td style="text-align:center;">3</td>
+        <td><strong>คุกกี้แอนด์ครีมสุดฟิน</strong><br/><span style="color:#666;font-size:12px;">Cookies &amp; Cream Crunch</span></td>
+        <td>ท็อปปิ้งจัดเต็ม · พร้อมเสิร์ฟ</td>
+        <td>ไอศกรีมนมสดวานิลลาผสมคุกกี้โอรีโอ้บดหยาบ ราดซอสช็อกโกแลตและคุกกี้เต็มชิ้น</td>
+        <td style="text-align:right;">฿49</td>
+        <td style="text-align:right;">฿69</td>
+      </tr>
+      <tr>
+        <td style="text-align:center;">4</td>
+        <td><strong>ชาไทยนมสดสูตรเข้ม</strong><br/><span style="color:#666;font-size:12px;">Classic Thai Milk Tea</span></td>
+        <td>ซิกเนเจอร์ · พร้อมเสิร์ฟ</td>
+        <td>ชาไทยชงสดกลิ่นหอมละมุน ปั่นกับนมสดแท้ ราดซอสคาราเมลและไข่มุกบุกบราวน์ชูการ์</td>
+        <td style="text-align:right;">฿45</td>
+        <td style="text-align:right;">฿65</td>
+      </tr>
+      <tr>
+        <td style="text-align:center;">5</td>
+        <td><strong>มัทฉะนมสดเกรดพรีเมียม</strong><br/><span style="color:#666;font-size:12px;">Kyoto Matcha Cream</span></td>
+        <td>ท็อปปิ้งจัดเต็ม · พร้อมเสิร์ฟ</td>
+        <td>มัทฉะแท้รสเข้มกลมกล่อม ไม่ขมฝาด เสิร์ฟคู่ถั่วแดงกวนหวานน้อยและครัมเบิล</td>
+        <td style="text-align:right;">฿55</td>
+        <td style="text-align:right;">฿75</td>
+      </tr>
+      <tr>
+        <td style="text-align:center;">6</td>
+        <td><strong>มะม่วงโยเกิร์ตสดชื่น</strong><br/><span style="color:#666;font-size:12px;">Mango Yogurt Sorbet</span></td>
+        <td>ผลไม้สด · พร้อมเสิร์ฟ</td>
+        <td>มะม่วงน้ำดอกไม้สุกหอมปั่นคู่โยเกิร์ตธรรมชาติ รสเปรี้ยวหวานสดชื่นคลายร้อน</td>
+        <td style="text-align:right;">฿45</td>
+        <td style="text-align:right;">฿65</td>
+      </tr></tbody>
+  </table>
+
+  
+</body>
+</html>
